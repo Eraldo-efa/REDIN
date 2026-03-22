@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <title>REDIN</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="REDIN é uma rede social onde você pode se conectar com amigos, compartilhar fotos e participar de eventos.">
+    <meta name="keywords" content="rede social, fotos, eventos, amigos, comunidade">
+    <meta name="author" content="Eraldo Fábio de Araújo">
+
+    <!-- Favicon -->
+    <link rel="icon" href="caminho/para/seu/favicon.ico" type="image/x-icon">
+
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-blue-grey.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Custom Styles -->
+    <style>
+        html, body, h1, h2, h3, h4, h5 {
+            font-family: "Open Sans", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="w3-theme-l5">
+
+<!-- Navbar -->
+<nav class="w3-top" role="navigation" aria-label="Main Navigation">
+    <div class="w3-bar w3-theme-d2 w3-left-align w3-large">
+        <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-padding-large w3-hover-white" href="javascript:void(0);" onclick="toggleNav()" aria-label="Menu">
+            <i class="fa fa-bars"></i>
+        </a>
+        <a href="#" class="w3-bar-item w3-button w3-padding-large w3-theme-d4" aria-label="Home">
+            <i class="fa fa-home w3-margin-right"></i>Logo
+        </a>
+        <a href="#" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white" title="News" aria-label="News">
+            <i class="fa fa-globe"></i>
+        </a>
+        <a href="#" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white" title="Account Settings" aria-label="Account Settings">
+            <i class="fa fa-user"></i>
+        </a>
+        <a href="#" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white" title="Messages" aria-label="Messages">
+            <i class="fa fa-envelope"></i>
+        </a>
+        <div class="w3-dropdown-hover w3-hide-small">
+            <button class="w3-button w3-padding-large" title="Notifications" aria-label="Notifications" onclick="toggleDropdown()">
+                <i class="fa fa-bell"></i>
+                <span class="w3-badge w3-right w3-small w3-green">3</span>
+            </button>
+            <div class="w3-dropdown-content w3-card-4 w3-bar-block" style="width:300px">
+                <a href="#" class="w3-bar-item w3-button">One new friend request</a>
+                <a href="#" class="w3-bar-item w3-button">John Doe posted on your wall</a>
+                <a href="#" class="w3-bar-item w3-button">Jane likes your post</a>
+            </div>
+        </div>
+        <a href="#" class="w3-bar-item w3-button w3-hide-small w3-right w3-padding-large w3-hover-white" title="My Account" aria-label="My Account">
+            <img src="/w3images/avatar2.png" class="w3-circle" style="height:23px;width:23px" alt="Avatar">
+        </a>
+    </div>
+</nav>
+
+<!-- Navbar on small screens -->
+<div id="navDemo" class="w3-bar-block w3-theme-d2 w3-hide w3-large" aria-label="Mobile Navigation">
+    <a href="#" class="w3-bar-item w3-button w3-padding-large" aria-label="Home" onclick="toggleNav()">
+        <i class="fa fa-home w3-margin-right"></i>Home
+    </a>
+    <a href="#" class="w3-bar-item w3-button w3-padding-large" aria-label="News" onclick="toggleNav()">
+        <i class="fa fa-globe w3-margin-right"></i>News
+    </a>
+    <a href="#" class="w3-bar-item w3-button w3-padding-large" aria-label="Account Settings" onclick="toggleNav()">
+        <i class="fa fa-user w3-margin-right"></i>Account Settings
+    </a>
+    <a href="#" class="w3-bar-item w3-button w3-padding-large" aria-label="Messages" onclick="toggleNav()">
+        <i class="fa fa-envelope w3-margin-right"></i>Messages
+    </a>
+    <div class="w3-dropdown-click">
+        <button class="w3-button w3-padding-large" aria-label="Notifications" onclick="toggleDropdown()">
+            <i class="fa fa-bell"></i>
+            <span class="w3-badge w3-right w3-small w3-green">3</span>
+        </button>
+        <div class="w3-dropdown-content w3-card-4 w3-bar-block" style="width:300px">
+            <a href="#" class="w3-bar-item w3-button">One new friend request</a>
+            <a href="#" class="w3-bar-item w3-button">John Doe posted on your wall</a>
+            <a href="#" class="w3-bar-item w3-button">Jane likes your post</a>
+        </div>
+    </div>
+    <a href="#" class="w3-bar-item w3-button w3-padding-large w3-right" aria-label="My Account" onclick="toggleNav()">
+        <img src="/w3images/avatar2.png" class="w3-circle" style="height:23px;width:23px" alt="Avatar">
+    </a>
+</div>
+
+<!-- Page Container -->
+<div class="w3-container w3-content" style="max-width:1400px;margin-top:80px">    
+  <!-- The Grid -->
+  <div class="w3-row">
+    <!-- Left Column -->
+    <div class="w3-col m3">
+      <!-- Profile -->
+      <div class="w3-card w3-round w3-white">
+        <div class="w3-container">
+          <h4 class="w3-center">Meu Perfil</h4>
+          <p class="w3-center">
+            <img src="/w3images/avatar3.png" class="w3-circle" style="height:106px;width:106px" alt="Avatar">
+          </p>
+          <hr>
+          <p><i class="fa fa-pencil fa-fw w3-margin-right w3-text-theme"></i> Designer, UI</p>
+          <p><i class="fa fa-home fa-fw w3-margin-right w3-text-theme"></i> Londres, Reino Unido</p>
+          <p><i class="fa fa-birthday-cake fa-fw w3-margin-right w3-text-theme"></i> 1 de abril de 1988</p>
+        </div>
+      </div>
+      <br>
+      
+      <!-- Accordion -->
+      <div class="w3-card w3-round">
+        <div class="w3-white">
+          <button onclick="myFunction('Demo1')" class="w3-button w3-block w3-theme-l1 w3-left-align" aria-expanded="false" aria-controls="Demo1">
+            <i class="fa fa-circle-o-notch fa-fw w3-margin-right"></i> Meus Grupos
+          </button>
+          <div id="Demo1" class="w3-hide w3-container">
+            <p>Algum texto..</p>
+          </div>
+          <button onclick="myFunction('Demo2')" class="w3-button w3-block w3-theme-l1 w3-left-align" aria-expanded="false" aria-controls="Demo2">
+            <i class="fa fa-calendar-check-o fa-fw w3-margin-right"></i> Meus Eventos
+          </button>
+          <div id="Demo2" class="w3-hide w3-container">
+            <p>Outro texto..</p>
+          </div>
+          <button onclick="myFunction('Demo3')" class="w3-button w3-block w3-theme-l1 w3-left-align" aria-expanded="false" aria-controls="Demo3">
+            <i class="fa fa-users fa-fw w3-margin-right"></i> Minhas Fotos
+          </button>
+          <div id="Demo3" class="w3-hide w3-container">
+            <div class="w3-row-padding">
+              <br>
+              <div class="w3-half">
+                <img src="/w3images/lights.jpg" style="width:100%" class="w3-margin-bottom" alt="Luzes do Norte">
+              </div>
+              <div class="w3-half">
+                <img src="/w3images/nature.jpg" style="width:100%" class="w3-margin-bottom" alt="Natureza">
+              </div>
+              <div class="w3-half">
+                <img src="/w3images/mountains.jpg" style="width:100%" class="w3-margin-bottom" alt="Montanhas">
+              </div>
+              <div class="w3-half">
+                <img src="/w3images/forest.jpg" style="width:100%" class="w3-margin-bottom" alt="Floresta">
+              </div>
+              <div class="w3-half">
+                <img src="/w3images/nature.jpg" style="width:100%" class="w3-margin-bottom" alt="Natureza">
+              </div>
+              <div class="w3-half">
+                <img src="/w3images/snow.jpg" style="width:100%" class="w3-margin-bottom" alt="Neve">
+              </div>
+            </div>
+          </div>
+        </div>      
+      </div>
+      <br>
+      
+      <!-- Interests --> 
+      <div class="w3-card w3-round w3-white w3-hide-small">
+        <div class="w3-container">
+          <p>Interesses</p>
+          <p>
+            <span class="w3-tag w3-small w3-theme-d5">Notícias</span>
+            <span class="w3-tag w3-small w3-theme-d4">W3Schools</span>
+            <span class="w3-tag w3-small w3-theme-d3">Rótulos</span>
+            <span class="w3-tag w3-small w3-theme-d2">Jogos</span>
+            <span class="w3-tag w3-small w3-theme-d1">Amigos</span>
+            <span class="w3-tag w3-small w3-theme">Jogos</span>
+            <span class="w3-tag w3-small w3-theme-l1">Amigos</span>
+            <span class="w3-tag w3-small w3-theme-l2">Comida</span>
+            <span class="w3-tag w3-small w3-theme-l3">Design</span>
+            <span class="w3-tag w3-small w3-theme-l4">Arte</span>
+            <span class="w3-tag w3-small w3-theme-l5">Fotos</span>
+          </p>
+        </div>
+      </div>
+      <br>
+      
+      <!-- Alert Box -->
+      <div class="w3-container w3-display-container w3-round w3-theme-l4 w3-border w3-theme-border w3-margin-bottom w3-hide-small">
+        <span onclick="this.parentElement.style.display='none'" class="w3-button w3-theme-l3 w3-display-topright" aria-label="Fechar">
+          <i class="fa fa-remove"></i>
+        </span>
+        <p><strong>Ei!</strong></p>
+        <p>Pessoas estão olhando para o seu perfil. Descubra quem.</p>
+      </div>
+    
+    <!-- End Left Column -->
+    </div>
+
+    <!-- Middle Column -->
+<div class="w3-col m7">
+  <div class="w3-row-padding">
+    <div class="w3-col m12">
+      <div class="w3-card w3-round w3-white">
+        <div class="w3-container w3-padding">
+          <h6 class="w3-opacity">Modelo de Mídia Social por w3.css</h6>
+          <p contenteditable="true" class="w3-border w3-padding" aria-label="Status">Status: Sentindo-se triste</p>
+          <button type="button" class="w3-button w3-theme"><i class="fa fa-pencil"></i> Postar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Postagem de Exemplos -->
+  <article class="w3-container w3-card w3-white w3-round w3-margin"><br>
+    <img src="/w3images/avatar2.png" alt="Avatar de John Doe" class="w3-left w3-circle w3-margin-right" style="width:60px">
+    <span class="w3-right w3-opacity">1 min</span>
+    <h4>John Doe</h4><br>
+    <hr class="w3-clear">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <div class="w3-row-padding" style="margin:0 -16px">
+      <div class="w3-half">
+        <img src="/w3images/lights.jpg" style="width:100%" alt="Luzes do Norte" class="w3-margin-bottom">
+      </div>
+      <div class="w3-half">
+        <img src="/w3images/nature.jpg" style="width:100%" alt="Natureza" class="w3-margin-bottom">
+      </div>
+    </div>
+    <button type="button" class="w3-button w3-theme-d1 w3-margin-bottom"><i class="fa fa-thumbs-up"></i> Curtir</button>
+    <button type="button" class="w3-button w3-theme-d2 w3-margin-bottom"><i class="fa fa-comment"></i> Comentar</button>
+  </article>
+
+  <article class="w3-container w3-card w3-white w3-round w3-margin"><br>
+    <img src="/w3images/avatar5.png" alt="Avatar de Jane Doe" class="w3-left w3-circle w3-margin-right" style="width:60px">
+    <span class="w3-right w3-opacity">16 min</span>
+    <h4>Jane Doe</h4><br>
+    <hr class="w3-clear">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <button type="button" class="w3-button w3-theme-d1 w3-margin-bottom"><i class="fa fa-thumbs-up"></i> Curtir</button>
+    <button type="button" class="w3-button w3-theme-d2 w3-margin-bottom"><i class="fa fa-comment"></i> Comentar</button>
+  </article>
+
+  <article class="w3-container w3-card w3-white w3-round w3-margin"><br>
+    <img src="/w3images/avatar6.png" alt="Avatar de Angie Jane" class="w3-left w3-circle w3-margin-right" style="width:60px">
+    <span class="w3-right w3-opacity">32 min</span>
+    <h4>Angie Jane</h4><br>
+    <hr class="w3-clear">
+    <p>Você viu isso?</p>
+    <img src="/w3images/nature.jpg" style="width:100%" class="w3-margin-bottom" alt="Natureza">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <button type="button" class="w3-button w3-theme-d1 w3-margin-bottom"><i class="fa fa-thumbs-up"></i> Curtir</button>
+    <button type="button" class="w3-button w3-theme-d2 w3-margin-bottom"><i class="fa fa-comment"></i> Comentar</button>
+  </article>
+  
+<!-- End Middle Column -->
+</div>
+    
+<!-- Right Column -->
+<aside class="w3-col m2">
+  <div class="w3-card w3-round w3-white w3-center">
+    <div class="w3-container">
+      <p>Eventos Futuros:</p>
+      <img src="/w3images/forest.jpg" alt="Floresta" style="width:100%;">
+      <p><strong>Feriado</strong></p>
+      <p>Sexta-feira 15:00</p>
+      <p><button class="w3-button w3-block w3-theme-l4" aria-label="Mais informações sobre o evento">Info</button></p>
+    </div>
+  </div>
+  <br>
+  
+  <div class="w3-card w3-round w3-white w3-center">
+    <div class="w3-container">
+      <p>Solicitação de Amigo</p>
+      <img src="/w3images/avatar6.png" alt="Avatar de Jane Doe" style="width:50%"><br>
+      <span>Jane Doe</span>
+      <div class="w3-row w3-opacity">
+        <div class="w3-half">
+          <button class="w3-button w3-block w3-green w3-section" title="Aceitar" aria-label="Aceitar solicitação de amizade"><i class="fa fa-check"></i></button>
+        </div>
+        <div class="w3-half">
+          <button class="w3-button w3-block w3-red w3-section" title="Recusar" aria-label="Recusar solicitação de amizade"><i class="fa fa-remove"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  
+  <div class="w3-card w3-round w3-white w3-padding-16 w3-center">
+    <p>ANÚNCIOS</p>
+  </div>
+  <br>
+  
+  <div class="w3-card w3-round w3-white w3-padding-32 w3-center">
+    <p><i class="fa fa-bug w3-xxlarge"></i></p>
+  </div>
+  
+<!-- End Right Column -->
+</aside>
+  </div>
+</div>
+
+<!-- End Page Container -->
+</div>
+<br>
+
+<!-- Footer -->
+<footer class="w3-container w3-theme-d3 w3-padding-16">
+  <h5>Rodapé</h5>
+  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank" rel="noopener noreferrer">w3.css</a></p>
+</footer>
+
+<script>
+// Função para alternar a exibição do acordeão
+function myFunction(id) {
+  var x = document.getElementById(id);
+  if (x.classList.contains("w3-show")) {
+    x.classList.remove("w3-show");
+    x.previousElementSibling.classList.remove("w3-theme-d1");
+  } else {
+    x.classList.add("w3-show");
+    x.previousElementSibling.classList.add("w3-theme-d1");
+  }
+}
+
+// Função para abrir ou fechar o menu em telas menores
+function toggleNav() {
+  var nav = document.getElementById("navDemo");
+  nav.classList.toggle("w3-show");
+}
+</script>
+
+
+</body>
+</html> 
